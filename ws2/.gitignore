@@ -1,0 +1,7 @@
+*.o
+source/*.o
+drivers/*.o
+kernel.elf
+os.iso
+iso/boot/kernel.elf
+logQ.txt

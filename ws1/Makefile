@@ -1,7 +1,7 @@
 CC = gcc
 AS = nasm
 CFLAGS = -m32 -Wall -Wextra -g
-ASFLAGS = -f elf
+ASFLAGS = -f elf -Isrc
 
 SRC = src
 TARGETS = $(SRC)/task1 \
